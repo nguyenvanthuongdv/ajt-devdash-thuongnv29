@@ -1,3 +1,4 @@
+import './style.css';
 import { fetchCategories, fetchProducts } from "./api";
 import { setState } from "./state";
 import { renderApp } from "./ui";
